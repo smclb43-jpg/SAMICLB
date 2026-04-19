@@ -1,0 +1,12 @@
+{
+  "name": "AFTEM Mobile Station",
+  "short_name": "AFTEM Mobile",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#edf4f7",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
